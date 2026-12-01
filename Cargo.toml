@@ -1,0 +1,13 @@
+[package]
+name = "advent-of-code-2026-rust"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = { version = "1.0.105", features = ["std", "backtrace"] }
+aoc_api = "5.0.3"
+tokio = { version = "1.54.1", features = ["fs", "macros", "rt"] }
+
+[[bin]]
+name = "day_1"
+path = "src/bin/day_1.rs"
